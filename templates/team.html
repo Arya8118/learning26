@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Team Page</h1>
+    <h1>Team Name : {{Team}}</h1>
+    <h2>Captain Name : {{Captain}}</h2>
+    <h2>Trophy : {{trophy}}</h2>
+    {%for i in team %}
+    <h3> {{i}}</h3>
+    {%endfor%}
+    {% if trophy >= 5 %}
+     <h1>CSK , MI </h1>
+     {% else %}
+      <h1>Every other team</h1>
+      {% endif %}
+</body>
+</html>
